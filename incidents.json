@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261129",
+    "name": "EyeOnTheSky",
+    "type": "Logic Error - Reflection Burn",
+    "Lost": 124.7,
+    "lossType": "BNB",
+    "Contract": "",
+    "chain": "BNB Chain"
+  },
+  {
     "date": "20261122",
     "name": "Fusionist",
     "type": "Private Key Compromise",

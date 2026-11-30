@@ -7235,5 +7235,13 @@
     "images": [],
     "Lost": "$1.29M",
     "Contract": ""
+  },
+  "EyeOnTheSky": {
+    "type": "Logic Error - Reflection Burn",
+    "date": "2026-11-29",
+    "rootCause": "Token's public `burn()` function mixed unit scales by subtracting raw token amount from both `_rOwned[msg.sender]` (reflection-scaled balance) and `_tTotal` (actual total supply). Attacker burned huge raw amount while spending tiny real balance, slashing `_tTotal` and spiking reflection rate. Crashed PancakeSwap EOS/WBNB pair's reported reserve from ~681,556 EOS to ~1 wei. Called `pair.sync()` to bake in deflated reserve, then swapped negligible EOS for entire WBNB balance.\n\n**Attack Tx:** [https://bscscan.com/tx/0xd5a678978cfece2a1a6d31696d2e92af4be6a0e57e29f12000d138296a8679fd](https://bscscan.com/tx/0xd5a678978cfece2a1a6d31696d2e92af4be6a0e57e29f12000d138296a8679fd)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2127310960738119698](https://twitter.com/DefimonAlerts/status/2127310960738119698)",
+    "images": [],
+    "Lost": "124.70 BNB",
+    "Contract": ""
   }
 }
