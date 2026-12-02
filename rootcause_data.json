@@ -7243,5 +7243,13 @@
     "images": [],
     "Lost": "124.70 BNB",
     "Contract": ""
+  },
+  "DiversiFi": {
+    "type": "Smart Contract Exploit",
+    "date": "2026-11-27",
+    "rootCause": "Attacker drained approximately $353,000 from DiversiFi vaults on Solana between 03:41-07:46 UTC on November 27, 2026. Stolen funds were bridged to Ethereum and deposited into Tornado Cash (191 ETH).\n\n**Attack Tx:** [https://etherscan.io/tx/0x0cab3800aa8e27e20ff7e4d0f28ef50977928c7afaf733972e570d5f7dd61017](https://etherscan.io/tx/0x0cab3800aa8e27e20ff7e4d0f28ef50977928c7afaf733972e570d5f7dd61017)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2127912911746011561](https://twitter.com/DefimonAlerts/status/2127912911746011561)",
+    "images": [],
+    "Lost": "$353.0K",
+    "Contract": ""
   }
 }

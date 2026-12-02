@@ -9,6 +9,15 @@
     "chain": "BNB Chain"
   },
   {
+    "date": "20261127",
+    "name": "DiversiFi",
+    "type": "Smart Contract Exploit",
+    "Lost": 353000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Solana"
+  },
+  {
     "date": "20261122",
     "name": "Fusionist",
     "type": "Private Key Compromise",
