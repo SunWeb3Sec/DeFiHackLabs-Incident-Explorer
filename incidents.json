@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261203",
+    "name": "Hydration",
+    "type": "Oracle Manipulation",
+    "Lost": 2200000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Polkadot"
+  },
+  {
     "date": "20261129",
     "name": "EyeOnTheSky",
     "type": "Logic Error - Reflection Burn",

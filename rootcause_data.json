@@ -7251,5 +7251,13 @@
     "images": [],
     "Lost": "$353.0K",
     "Contract": ""
+  },
+  "Hydration": {
+    "type": "Oracle Manipulation",
+    "date": "2026-12-03",
+    "rootCause": "Unauthorized Wormhole price message set SPY oracle to $2B on Hydration, enabling undercollateralized borrows. Attacker (0x0da7a527940cddfd8c4e6abfe671f07d41769f21) published false price from Base; oracle accepted it despite non-standard source. Executed 19 borrows across 17 assets in 90 seconds using 0.01 SPY as collateral. Total traced: 1,446.8 ETH. Funds exited via Snowbridge: 361 ETH + 1.35M apyUSD (swapped to ~1,085 ETH); 1,421 ETH in second wallet.\n\n**Attack Tx:** [https://etherscan.io/tx/0x224e7301ab60af7b957627cb22c21c61628fccb3c9127f64ce84c4a0e0d00ff1](https://etherscan.io/tx/0x224e7301ab60af7b957627cb22c21c61628fccb3c9127f64ce84c4a0e0d00ff1)\n\n**Source:** [https://twitter.com/CertiKAlert/status/2128431111533645961](https://twitter.com/CertiKAlert/status/2128431111533645961)",
+    "images": [],
+    "Lost": "$2.20M",
+    "Contract": ""
   }
 }
