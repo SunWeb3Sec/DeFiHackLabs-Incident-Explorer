@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261204",
+    "name": "PeakDeFi",
+    "type": "Flash Loan",
+    "Lost": 33800.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261203",
     "name": "Hydration",
     "type": "Oracle Manipulation",
@@ -7,6 +16,15 @@
     "lossType": "USD",
     "Contract": "",
     "chain": "Polkadot"
+  },
+  {
+    "date": "20261202",
+    "name": "ApeChain",
+    "type": "Native Yield Exploit",
+    "Lost": 138000000.0,
+    "lossType": "APE",
+    "Contract": "",
+    "chain": "ApeChain"
   },
   {
     "date": "20261129",
