@@ -7259,5 +7259,21 @@
     "images": [],
     "Lost": "$2.20M",
     "Contract": ""
+  },
+  "PeakDeFi": {
+    "type": "Flash Loan",
+    "date": "2026-12-04",
+    "rootCause": "Flash-loan attack exploiting referral commission calculation. Attacker flash-borrowed 50M USDC from Morpho, deposited into PeakDeFiFund via depositUSDC() with attacker-controlled referrer contract. Fund's peakReferralRedeemCommissionForCycle immediately paid ~33.8K USDC in referral commissions based on temporarily inflated balance before withdrawal. Attacker repaid loan, kept ~15.2K USDC + 1.07 ETH profit.\n\n**Attack Tx:** [https://etherscan.io/tx/0xf73b9bd1eadcbbe58695b1bf2ec84a27c360ef3bb94d58e30e6570e21f07aef7](https://etherscan.io/tx/0xf73b9bd1eadcbbe58695b1bf2ec84a27c360ef3bb94d58e30e6570e21f07aef7)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2128832225487536158](https://twitter.com/DefimonAlerts/status/2128832225487536158)",
+    "images": [],
+    "Lost": "$33.8K",
+    "Contract": ""
+  },
+  "ApeChain": {
+    "type": "Native Yield Exploit",
+    "date": "2026-12-02",
+    "rootCause": "Exploited ApeChain native yield system (ApeChain tx 0xee4ab556e8073393ee779d7381fed7528e520bf47f3e4145d56f643ac6cde949) to withdraw 138M APE from Ethereum ApeOFTAdapter bridge (Ethereum tx 0xc3b927a9aa06fb89b865edc21848f3bc9bab878a416326bb7d7c91dcec8de5f6). Valued at pre-exploit price $0.07171/APE = ~$9.9M USD. Full trace shared with exchanges and law enforcement.\n\n**Attack Tx:** [https://etherscan.io/tx/0xc3b927a9aa06fb89b865edc21848f3bc9bab878a416326bb7d7c91dcec8de5f6](https://etherscan.io/tx/0xc3b927a9aa06fb89b865edc21848f3bc9bab878a416326bb7d7c91dcec8de5f6)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2128876211250114766](https://twitter.com/DefimonAlerts/status/2128876211250114766)",
+    "images": [],
+    "Lost": "138000000.00 APE",
+    "Contract": ""
   }
 }
