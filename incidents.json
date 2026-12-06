@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261207",
+    "name": "DORY",
+    "type": "Minting Exploit",
+    "Lost": 2230000.0,
+    "lossType": "USDC",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261204",
     "name": "PeakDeFi",
     "type": "Flash Loan",

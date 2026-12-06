@@ -7275,5 +7275,13 @@
     "images": [],
     "Lost": "138000000.00 APE",
     "Contract": ""
+  },
+  "DORY": {
+    "type": "Minting Exploit",
+    "date": "2026-12-07",
+    "rootCause": "1M DORY tokens fraudulently minted. Exploiter swapped stolen DORY for 2.23M USDC, currently held at 0xDD4e2...DaF3. Token down 99.9%.\n\n**Source:** [https://twitter.com/PeckShieldAlert/status/2129571882710221062](https://twitter.com/PeckShieldAlert/status/2129571882710221062)",
+    "images": [],
+    "Lost": "$2.23M",
+    "Contract": ""
   }
 }
