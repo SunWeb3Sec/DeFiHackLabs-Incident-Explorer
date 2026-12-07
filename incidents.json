@@ -9,6 +9,15 @@
     "chain": "Ethereum"
   },
   {
+    "date": "20261207",
+    "name": "Tetu",
+    "type": "Approval Exploitation",
+    "Lost": 67000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261204",
     "name": "PeakDeFi",
     "type": "Flash Loan",

@@ -7283,5 +7283,13 @@
     "images": [],
     "Lost": "$2.23M",
     "Contract": ""
+  },
+  "Tetu": {
+    "type": "Approval Exploitation",
+    "date": "2026-12-07",
+    "rootCause": "Attacker exploited old approvals from when Tetu was operational. Attacker made a call function that drained multiple users. At least one user lost $67k (0x08102d5b524b78479Df89133f202e9fD76bdA209).\n\n**Attack Tx:** [https://etherscan.io/tx/0x33d8c7ea49a88c4cf4621944db6a7d92910c75643f85568a8068c5dd93ba4495](https://etherscan.io/tx/0x33d8c7ea49a88c4cf4621944db6a7d92910c75643f85568a8068c5dd93ba4495)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2129795767149711486](https://twitter.com/DefimonAlerts/status/2129795767149711486)",
+    "images": [],
+    "Lost": "$67.0K",
+    "Contract": ""
   }
 }
