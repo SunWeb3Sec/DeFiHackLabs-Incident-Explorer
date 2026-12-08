@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261208",
+    "name": "XaveFinance",
+    "type": "Oracle Manipulation",
+    "Lost": 16978.26,
+    "lossType": "USDC",
+    "Contract": "",
+    "chain": "Polygon"
+  },
+  {
     "date": "20261207",
     "name": "DORY",
     "type": "Minting Exploit",
