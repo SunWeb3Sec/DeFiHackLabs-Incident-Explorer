@@ -7291,5 +7291,13 @@
     "images": [],
     "Lost": "$67.0K",
     "Contract": ""
+  },
+  "XaveFinance": {
+    "type": "Oracle Manipulation",
+    "date": "2026-12-08",
+    "rootCause": "HLP-tagPHP-USDC pool pricing inconsistency. originSwap paid 31,186.54 USDC for 2,000,000 PHP while targetSwap charged only ~92.9% parity (28,973.01 USDC). No bid/ask consistency check, TWAP or deviation threshold. Balancer flash-loan-funded buy-then-sell round trip extracted the spread 20 times. Attacker: 0x2323cd8e8fd329374e79299d69fe76fc62ccff9d\n\n**Attack Tx:** [https://polygonscan.com/tx/0x815a363ba0bf95cbce1634dd5b7e611e26696d2b6ed5ba92d19e2bde8c79d116](https://polygonscan.com/tx/0x815a363ba0bf95cbce1634dd5b7e611e26696d2b6ed5ba92d19e2bde8c79d116)\n\n**Source:** [https://twitter.com/SlowMist_Team/status/2130201109184790959](https://twitter.com/SlowMist_Team/status/2130201109184790959)",
+    "images": [],
+    "Lost": "$17.0K",
+    "Contract": ""
   }
 }
