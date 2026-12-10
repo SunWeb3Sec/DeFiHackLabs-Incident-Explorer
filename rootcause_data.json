@@ -7299,5 +7299,13 @@
     "images": [],
     "Lost": "$17.0K",
     "Contract": ""
+  },
+  "AllBlue": {
+    "type": "Frontrunning MEV Exploit",
+    "date": "2026-12-09",
+    "rootCause": "MiningPool frontrunning exploit extracted multi-token losses: USDC 121,335 + USDT 20,404 + AVAX 1,509 + WAVAX 484 + WETH.e 3.175 + BTC.b 0.235 + sAVAX 58.9 + CLAM 1,486,838. 90% recovered as whitehat recovery, 10% retained as bounty.\n\n**Attack Tx:** [https://snowscan.xyz/tx/0xb7651724f651a5e5faf2c7f8bca06fe50e877fcdfeae83b33635708c00b068aa](https://snowscan.xyz/tx/0xb7651724f651a5e5faf2c7f8bca06fe50e877fcdfeae83b33635708c00b068aa)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2130829384965579248](https://twitter.com/DefimonAlerts/status/2130829384965579248)",
+    "images": [],
+    "Lost": "$480.0K",
+    "Contract": ""
   }
 }

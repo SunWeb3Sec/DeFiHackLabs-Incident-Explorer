@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261209",
+    "name": "AllBlue",
+    "type": "Frontrunning MEV Exploit",
+    "Lost": 480000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Avalanche"
+  },
+  {
     "date": "20261208",
     "name": "XaveFinance",
     "type": "Oracle Manipulation",
