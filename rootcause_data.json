@@ -7307,5 +7307,13 @@
     "images": [],
     "Lost": "$480.0K",
     "Contract": ""
+  },
+  "Hylo": {
+    "type": "Protocol Exploit",
+    "date": "2026-12-12",
+    "rootCause": "Hylo protocol on Solana was exploited. The hyloUSD token dropped -13% to $0.86. The exploiter bridged stolen funds to Ethereum and netted 4.169K ETH (~$6.1M).\n\n**Source:** [https://x.com/hylo_so/status/2131576253475946896](https://x.com/hylo_so/status/2131576253475946896)",
+    "images": [],
+    "Lost": "4169.00 ETH",
+    "Contract": ""
   }
 }
