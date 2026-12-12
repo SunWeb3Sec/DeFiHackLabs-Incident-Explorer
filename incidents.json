@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261212",
+    "name": "Hylo",
+    "type": "Protocol Exploit",
+    "Lost": 4169.0,
+    "lossType": "ETH",
+    "Contract": "",
+    "chain": "Solana"
+  },
+  {
     "date": "20261209",
     "name": "AllBlue",
     "type": "Frontrunning MEV Exploit",
