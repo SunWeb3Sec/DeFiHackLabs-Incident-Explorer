@@ -7315,5 +7315,21 @@
     "images": [],
     "Lost": "4169.00 ETH",
     "Contract": ""
+  },
+  "Omnipair": {
+    "type": "MEV Exploit",
+    "date": "2026-12-15",
+    "rootCause": "Attacker liquidated their own Omnipair V1 borrow positions to manipulate reserves used for swap pricing. Then extracted assets through trades at distorted prices across 27 pools. In one TRCH1 transaction, effective swap prices differed by 16.8×. Attacker: FMQP49PYahLMyMmRKzLuJ3tM6KddWZ1JDhjTgUZLYc5X\n\n**Attack Tx:** [https://solscan.io/tx/UeJjxPWWsjoqCdeXpCK8AfErdt5w2vJ55HRSE8Lnemd4PttfwY4a7CSuvY8qAo4AcxtgugJQmuY2dyuxFYE37p7](https://solscan.io/tx/UeJjxPWWsjoqCdeXpCK8AfErdt5w2vJ55HRSE8Lnemd4PttfwY4a7CSuvY8qAo4AcxtgugJQmuY2dyuxFYE37p7)\n\n**Source:** [https://twitter.com/CertiKAlert/status/2132699293886898642](https://twitter.com/CertiKAlert/status/2132699293886898642)",
+    "images": [],
+    "Lost": "$155.0K",
+    "Contract": ""
+  },
+  "PoolTogether": {
+    "type": "Private Key Compromise",
+    "date": "2026-12-15",
+    "rootCause": "Admin key was compromised and used to upgrade legacy Pod AdminUpgradeabilityProxy implementation to Multicall3 contract. Attacker batched ~60 ERC20.transferFrom() calls to drain stale USDC allowances from victim addresses (addresses had prior approvals from legitimate deposits). Proceeds swapped through Uniswap V3 and withdrawn as ~102.3 WETH (~$142K) to attacker EOA.\n\n**Attack Tx:** [https://etherscan.io/tx/0x93373cfa8ae9908176cb2509ccd481abd9601a6eb50a478ef332c3eda5778688](https://etherscan.io/tx/0x93373cfa8ae9908176cb2509ccd481abd9601a6eb50a478ef332c3eda5778688)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2132868677800231117](https://twitter.com/DefimonAlerts/status/2132868677800231117)",
+    "images": [],
+    "Lost": "$142.2K",
+    "Contract": ""
   }
 }
