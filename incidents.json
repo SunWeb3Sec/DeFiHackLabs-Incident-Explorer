@@ -1,5 +1,23 @@
 [
   {
+    "date": "20261215",
+    "name": "Omnipair",
+    "type": "MEV Exploit",
+    "Lost": 155000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Solana"
+  },
+  {
+    "date": "20261215",
+    "name": "PoolTogether",
+    "type": "Private Key Compromise",
+    "Lost": 142180.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261212",
     "name": "Hylo",
     "type": "Protocol Exploit",
