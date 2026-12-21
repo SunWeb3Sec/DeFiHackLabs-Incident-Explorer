@@ -1,5 +1,32 @@
 [
   {
+    "date": "20261221",
+    "name": "SynFutures",
+    "type": "Flash Loan / Price Manipulation",
+    "Lost": 306000.0,
+    "lossType": "USDC",
+    "Contract": "",
+    "chain": "Base"
+  },
+  {
+    "date": "20261220",
+    "name": "MYTHToken",
+    "type": "Flash Loan / Oracle Manipulation",
+    "Lost": 75679.0,
+    "lossType": "USDT",
+    "Contract": "",
+    "chain": "BNB Chain"
+  },
+  {
+    "date": "20261220",
+    "name": "EVAA",
+    "type": "Unknown",
+    "Lost": 1210000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "TON"
+  },
+  {
     "date": "20261215",
     "name": "Omnipair",
     "type": "MEV Exploit",
