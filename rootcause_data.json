@@ -7331,5 +7331,29 @@
     "images": [],
     "Lost": "$142.2K",
     "Contract": ""
+  },
+  "MYTHToken": {
+    "type": "Flash Loan / Oracle Manipulation",
+    "date": "2026-12-20",
+    "rootCause": "Attacker flash-borrowed 701.6K MYTH via PancakeSwap V3, dumped into thin MYTH/USDT pair to crash spot price. Victim vault's sell function priced via manipulable PancakeRouter.getAmountsOut instead of TWAP; signer-signed orders contained no price cap. Attacker sold into vault at inflated rate, extracting ~777K USDT from vault for ~241K MYTH, repaid 701,670 USDT, netted 75,679 USDT profit.\n\n**Attack Tx:** [https://bscscan.com/tx/0x883f46ed6861f07b3b69b646f7e6ac60d805b5cfc75aebe1fd28b0fd6db80262](https://bscscan.com/tx/0x883f46ed6861f07b3b69b646f7e6ac60d805b5cfc75aebe1fd28b0fd6db80262)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2134743715616874903](https://twitter.com/DefimonAlerts/status/2134743715616874903)",
+    "images": [],
+    "Lost": "$75.7K",
+    "Contract": ""
+  },
+  "EVAA": {
+    "type": "Unknown",
+    "date": "2026-12-20",
+    "rootCause": "TON-based DeFi lending protocol paused pools after attacker took approximately $1.21 million. Specific attack vector not disclosed in source.\n\n**Source:** [https://twitter.com/BlockSecTeam/status/2134851137744630188](https://twitter.com/BlockSecTeam/status/2134851137744630188)",
+    "images": [],
+    "Lost": "$1.21M",
+    "Contract": ""
+  },
+  "SynFutures": {
+    "type": "Flash Loan / Price Manipulation",
+    "date": "2026-12-21",
+    "rootCause": "Attacker flash-borrowed ~$168M USDC from Morpho, deployed 20+ helper contracts to execute trade() calls against SynFutures V3 pool (0x04d7...0749), skewing state before add() call. Pool accounting moved far enough to extract value beyond supported liquidity; unverified implementation prevented source-level root cause analysis.\n\n**Attack Tx:** [https://basescan.org/tx/0x1a29b79b716a692d4fd9758a6f01dc88395ad95059f4ea2d27f643c6f645f894](https://basescan.org/tx/0x1a29b79b716a692d4fd9758a6f01dc88395ad95059f4ea2d27f643c6f645f894)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2135064524545774054](https://twitter.com/DefimonAlerts/status/2135064524545774054)",
+    "images": [],
+    "Lost": "$306.0K",
+    "Contract": ""
   }
 }
