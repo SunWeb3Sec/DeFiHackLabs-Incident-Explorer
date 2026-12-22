@@ -7355,5 +7355,21 @@
     "images": [],
     "Lost": "$306.0K",
     "Contract": ""
+  },
+  "TLDSaveVault": {
+    "type": "Unauthorized Access",
+    "date": "2026-12-22",
+    "rootCause": "Attacker took approximately 130,400 DAI from vault belonging to 111 depositors. Attack mechanism not specified in available information.\n\n**Attack Tx:** [https://etherscan.io/tx/0x0af5d1a1a8ae477862fd93a7015e3a9275e744ab006f6b09ebf14da8dba75121](https://etherscan.io/tx/0x0af5d1a1a8ae477862fd93a7015e3a9275e744ab006f6b09ebf14da8dba75121)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2135311009539568117](https://twitter.com/DefimonAlerts/status/2135311009539568117)",
+    "images": [],
+    "Lost": "$130.4K",
+    "Contract": ""
+  },
+  "Looputo": {
+    "type": "Compromised Key",
+    "date": "2026-12-21",
+    "rootCause": "Attacker used compromised keeper key to drain user funds from wstETH and weETH pools.\n\n**Attack Tx:** [https://etherscan.io/tx/0xba98f489c532a21c942e2887d7c04cefb6e8635c71408fd818c8c4d4905bf493](https://etherscan.io/tx/0xba98f489c532a21c942e2887d7c04cefb6e8635c71408fd818c8c4d4905bf493)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2135420580841091204](https://twitter.com/DefimonAlerts/status/2135420580841091204)",
+    "images": [],
+    "Lost": "301.79 WETH",
+    "Contract": ""
   }
 }
