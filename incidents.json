@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261222",
+    "name": "TLDSaveVault",
+    "type": "Unauthorized Access",
+    "Lost": 130400.0,
+    "lossType": "DAI",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261221",
     "name": "SynFutures",
     "type": "Flash Loan / Price Manipulation",
@@ -7,6 +16,15 @@
     "lossType": "USDC",
     "Contract": "",
     "chain": "Base"
+  },
+  {
+    "date": "20261221",
+    "name": "Looputo",
+    "type": "Compromised Key",
+    "Lost": 301.786,
+    "lossType": "WETH",
+    "Contract": "",
+    "chain": "Ethereum"
   },
   {
     "date": "20261220",
