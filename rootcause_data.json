@@ -7371,5 +7371,13 @@
     "images": [],
     "Lost": "301.79 WETH",
     "Contract": ""
+  },
+  "ButterNetwork": {
+    "type": "Memory Corruption",
+    "date": "2026-12-25",
+    "rootCause": "The ButterRouterV3._callBack() function lacks upper-bound validation on the offset parameter in inline assembly mstore(add(callPayload, offset), _amount). Attacker-controlled offset causes wrapping arithmetic that overwrites the free memory pointer (0x40). The attacker's fake token's approve return data then overwrites callParam.target and calldata, bypassing the target whitelist and funcBlackList checks. This enables arbitrary transferFrom calls on user-approved tokens. Vulnerable contract: 0xee030ec6f4307411607e55acd08e628ae6655b86. Primary attacker: 0x7302D08EfB89d60815B4016EB0390AC90D011E0f. Affected chains: Ethereum, Base, Arbitrum, Polygon, BSC, Optimism.\n\n**Attack Tx:** [https://bscscan.com/tx/0x0a93757f507e7897fe00df0337531e322b84ed676a5544fc0e11d5243f531008](https://bscscan.com/tx/0x0a93757f507e7897fe00df0337531e322b84ed676a5544fc0e11d5243f531008)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2136052072709533715](https://twitter.com/DefimonAlerts/status/2136052072709533715)",
+    "images": [],
+    "Lost": "$2.81M",
+    "Contract": ""
   }
 }
