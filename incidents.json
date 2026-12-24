@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261225",
+    "name": "ButterNetwork",
+    "type": "Memory Corruption",
+    "Lost": 2810000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261222",
     "name": "TLDSaveVault",
     "type": "Unauthorized Access",
