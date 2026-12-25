@@ -7379,5 +7379,21 @@
     "images": [],
     "Lost": "$2.81M",
     "Contract": ""
+  },
+  "MST": {
+    "type": "Unknown",
+    "date": "2026-12-07",
+    "rootCause": "MST exploit on BSC reported to have cost users $1,370,000 in total according to victim reports. Specific attack mechanism not detailed in available messages.\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2136178523358241235](https://twitter.com/DefimonAlerts/status/2136178523358241235)",
+    "images": [],
+    "Lost": "$1.37M",
+    "Contract": ""
+  },
+  "SifiOrg": {
+    "type": "Memory Bounds Checking",
+    "date": "2026-12-26",
+    "rootCause": "WarpLink.processWarpStatelessMulti (reached via warpLinkEngage, selector 0xdcc45551) lacked bounds checking on caller-supplied amountOffset before inline-assembly mstore. Combining 2-part split with out-of-bounds memory writes overwrote TransientState.payer and TransientState.amount in memory to trigger unauthorized safeTransferFrom calls. Drained pre-approved victim ERC-20 allowances across Ethereum, Optimism, Polygon, BSC, and Base. Vulnerable Contract: 0x65c49e9996a877d062085b71e1460ffbe3c4c5aa. Attackers: 0x7226a0eddb42399d6f8a8e4ffe759e082e1f7178, 0xB929C7215c0ec8EbAD5fBf73b1Da63bccfFf1896, 0x000000000000e4735758ae082Fcdcf4f84317e7c.\n\n**Attack Tx:** [https://etherscan.io/tx/0x7c7757d5c82090b6df83bcca2142e8a7fb778b5dd79c57839bddf7a2771aedce](https://etherscan.io/tx/0x7c7757d5c82090b6df83bcca2142e8a7fb778b5dd79c57839bddf7a2771aedce)\n\n**Source:** [https://twitter.com/SlowMist_Team/status/2136490717396787384](https://twitter.com/SlowMist_Team/status/2136490717396787384)",
+    "images": [],
+    "Lost": "$234.0K",
+    "Contract": ""
   }
 }
