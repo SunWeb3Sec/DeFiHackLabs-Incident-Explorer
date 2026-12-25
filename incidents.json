@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261226",
+    "name": "SifiOrg",
+    "type": "Memory Bounds Checking",
+    "Lost": 234000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Multi-chain"
+  },
+  {
     "date": "20261225",
     "name": "ButterNetwork",
     "type": "Memory Corruption",
@@ -115,6 +124,15 @@
     "lossType": "USD",
     "Contract": "",
     "chain": "Ethereum"
+  },
+  {
+    "date": "20261207",
+    "name": "MST",
+    "type": "Unknown",
+    "Lost": 1370000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "BNB"
   },
   {
     "date": "20261204",
