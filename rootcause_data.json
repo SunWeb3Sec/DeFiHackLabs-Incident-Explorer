@@ -7395,5 +7395,13 @@
     "images": [],
     "Lost": "$234.0K",
     "Contract": ""
+  },
+  "PaymentHub": {
+    "type": "Reentrancy",
+    "date": "2026-12-27",
+    "rootCause": "PaymentHub v12 (0xa537D23a76EC454F0874AD4508794b17eD9BE610) payFromERC20AndNotify verified payment via brokerbot ZCHF balance delta. Attacker supplied non-standard ERC20 token (0x65E25Ba0) triggering 48 reentrant payFromERC20AndNotify calls via transferFrom callback. Each call delivered SHIB (path SHIB/WETH) instead of ZCHF; balance check passed due to manufactured delta from nested payments and brokerbot refunds. Net: 1,694.30 ZCHF + 93,199.49 SHIB paid for 94,893.80 ZCHF of BOSS. BOSS pledged in cloned Position 0xE0667E76 to mint 55,625 ZCHF (33,375 to attacker, 22,250 to reserve). Attacker: 0xB929C7215c0ec8EbAD5fBf73b1Da63bccfFf1896. Victim: 0x3E73d3Fc22A8637b2c16790Aa2c0E2d552d44E69.\n\n**Attack Tx:** [https://etherscan.io/tx/0x064f951c4c13d2d2d96753d9ad15eadabb4850d184b4ff257048651d48de1b3c](https://etherscan.io/tx/0x064f951c4c13d2d2d96753d9ad15eadabb4850d184b4ff257048651d48de1b3c)\n\n**Source:** [https://twitter.com/SlowMist_Team/status/2136829400729735275](https://twitter.com/SlowMist_Team/status/2136829400729735275)",
+    "images": [],
+    "Lost": "23.41 ETH",
+    "Contract": ""
   }
 }
