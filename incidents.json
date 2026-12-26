@@ -1,5 +1,14 @@
 [
   {
+    "date": "20261227",
+    "name": "PaymentHub",
+    "type": "Reentrancy",
+    "Lost": 23.41,
+    "lossType": "ETH",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261226",
     "name": "SifiOrg",
     "type": "Memory Bounds Checking",
