@@ -27,6 +27,15 @@
     "chain": "Ethereum"
   },
   {
+    "date": "20261225",
+    "name": "Tizi",
+    "type": "Unknown",
+    "Lost": 179496.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
     "date": "20261222",
     "name": "TLDSaveVault",
     "type": "Unauthorized Access",

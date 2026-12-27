@@ -7403,5 +7403,13 @@
     "images": [],
     "Lost": "23.41 ETH",
     "Contract": ""
+  },
+  "Tizi": {
+    "type": "Unknown",
+    "date": "2026-12-25",
+    "rootCause": "Funds stolen from Tizi contracts on 25 December 2026. Total loss: 143,408 DAI + 23.13 ETH (~$179,496). Funds held at 0x63279BE1b840A9E356d1C89d32bB4Ca7A8054Ed1. Protocol offering 20% white-hat recovery bounty; deadline 31 December 2026, 23:59 UTC. Recovery multisig: 0xa07464bA33911ae85cC8A33D0A3278112439946f\n\n**Attack Tx:** [https://etherscan.io/tx/0xdc464413739cfc58eb219f72497afc30ad4173c2e50410c097b2d16478f5a034](https://etherscan.io/tx/0xdc464413739cfc58eb219f72497afc30ad4173c2e50410c097b2d16478f5a034)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2137212187093450866](https://twitter.com/DefimonAlerts/status/2137212187093450866)",
+    "images": [],
+    "Lost": "$179.5K",
+    "Contract": ""
   }
 }
