@@ -1,5 +1,23 @@
 [
   {
+    "date": "20261229",
+    "name": "SwerveFinance",
+    "type": "Flash Loan",
+    "Lost": 112840.22,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Ethereum"
+  },
+  {
+    "date": "20261229",
+    "name": "Ultron",
+    "type": "Bridge Exploit",
+    "Lost": 400000.0,
+    "lossType": "USD",
+    "Contract": "",
+    "chain": "Multi-chain"
+  },
+  {
     "date": "20261227",
     "name": "PaymentHub",
     "type": "Reentrancy",
