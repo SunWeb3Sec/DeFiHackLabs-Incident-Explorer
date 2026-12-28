@@ -7411,5 +7411,21 @@
     "images": [],
     "Lost": "$179.5K",
     "Contract": ""
+  },
+  "SwerveFinance": {
+    "type": "Flash Loan",
+    "date": "2026-12-29",
+    "rootCause": "Curve yPool Vyper vulnerability. Prices operations using only instantaneous self.balances without TWAP/oracle protection. When coin xp ≈ 1 wei, get_D division guard degenerates, distorting invariant D. LP mint/burn computed on distorted D. Attacker used layered flash loans to press USDC to 1 wei, minted ~98% LP at negligible cost, then drained imbalanced 4-coin set via remove_liquidity_imbalance. Attacker: 0xaa5ff0611e2eada0f5fef3ffcaca839dbcd4fe26, Victim: 0x329239599afb305da0a2ec69c58f8a6697f9f88d, Vulnerable: 0xA5407eAE9Ba41422680e2e00537571bcC53efBfD.\n\n**Attack Tx:** [https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5](https://etherscan.io/tx/0xe5f97a904ff73b805630692cf409c3f0f1029840479f2f866761c067fe1d6fb5)\n\n**Source:** [https://twitter.com/SlowMist_Team/status/2137503789720682531](https://twitter.com/SlowMist_Team/status/2137503789720682531)",
+    "images": [],
+    "Lost": "$112.8K",
+    "Contract": ""
+  },
+  "Ultron": {
+    "type": "Bridge Exploit",
+    "date": "2026-12-29",
+    "rootCause": "Unauthorized withdrawals of $400K+ from Ultron ($ULX) bridge across Ethereum, BSC, Base, Avalanche, and Polygon. Funds consolidated to single fresh address within 12 minutes. USDT on Ethereum swapped to ETH.\n\n**Source:** [https://twitter.com/realScamSniffer/status/2137525751331393761](https://twitter.com/realScamSniffer/status/2137525751331393761)",
+    "images": [],
+    "Lost": "$400.0K",
+    "Contract": ""
   }
 }
