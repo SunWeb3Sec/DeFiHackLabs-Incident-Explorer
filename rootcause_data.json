@@ -7427,5 +7427,13 @@
     "images": [],
     "Lost": "$400.0K",
     "Contract": ""
+  },
+  "VeloProtocol": {
+    "type": "Private Key Compromise",
+    "date": "2026-12-26",
+    "rootCause": "ProxyAdmin owner key compromised via EIP-7702 delegation. Attacker used executeWithSignature module to run upgradeAndCall on VELO token proxy (0xdd3e…1945), switching to malicious implementation (0xbd72…f0b2). Batch transferFrom swept ~84.5M VELO from ~300 users with unlimited allowances. Proxy reverted to original to hide attack. Sender 0x4b0f…2838 relayed signed calls indicating admin key compromise. Payee: 0xabce…27f0\n\n**Attack Tx:** [https://bscscan.com/tx/0x17c3c11a1cd7f9c0aa57fdc280cdb51017349ed3fb2e53ce95fb6471ad542a81](https://bscscan.com/tx/0x17c3c11a1cd7f9c0aa57fdc280cdb51017349ed3fb2e53ce95fb6471ad542a81)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2137920821494444251](https://twitter.com/DefimonAlerts/status/2137920821494444251)",
+    "images": [],
+    "Lost": "$119.0K",
+    "Contract": ""
   }
 }
