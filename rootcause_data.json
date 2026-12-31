@@ -7435,5 +7435,21 @@
     "images": [],
     "Lost": "$119.0K",
     "Contract": ""
+  },
+  "FlashMall": {
+    "type": "Logic Error",
+    "date": "2026-12-30",
+    "rootCause": "Trade contract used address(0) as FifoQueue empty sentinel but accepted recipient=address(0) in buy/sell functions. Attacker placed dust orders to 0x1 and 0x0 plus large orders at same price. Price aggregation returned full price-level but takeSell/takeBuy stopped after only 1e-6 amount. Revoke refunded wrong side, causing internal balance to grow 1.7x per iteration. Attacker drained vault balances by converting through ExchangePool, pointMint, and PancakeV3 to USDT.\n\n**Attack Tx:** [https://bscscan.com/tx/0x34e274f253db68862f1961d32c4163e6fb6eb3df1b26bf05b2b7fdb62475e4d6](https://bscscan.com/tx/0x34e274f253db68862f1961d32c4163e6fb6eb3df1b26bf05b2b7fdb62475e4d6)\n\n**Source:** [https://twitter.com/DefimonAlerts/status/2138490710923853848](https://twitter.com/DefimonAlerts/status/2138490710923853848)",
+    "images": [],
+    "Lost": "$143.7K",
+    "Contract": ""
+  },
+  "ARESSHIELD": {
+    "type": "Access Control Bypass",
+    "date": "2027-01-01",
+    "rootCause": "delegate2 function (0xfc04ea20) in contract 0x5d739fd5 lacked access control, allowing anyone to overwrite delegatecall target at storage slot 0x53. Fallback delegatecalled storage_53 on any unmatched selector. Attacker exploited dual-route fallback (revert on checked delegate → downgrade to unchecked delegate2) and triggered 0x7501c833 to execute malicious code in Shield context, draining victim ARES token allowances via transferFrom.\n\n**Attack Tx:** [https://etherscan.io/tx/0x32973f196beda79738404b7f9b7f00b6f7b1aa9f6aea7dc91c0b43c9cfb00c18](https://etherscan.io/tx/0x32973f196beda79738404b7f9b7f00b6f7b1aa9f6aea7dc91c0b43c9cfb00c18)\n\n**Source:** [https://twitter.com/SlowMist_Team/status/2138653997737427375](https://twitter.com/SlowMist_Team/status/2138653997737427375)",
+    "images": [],
+    "Lost": "$7.4K",
+    "Contract": ""
   }
 }
