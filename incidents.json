@@ -1,5 +1,14 @@
 [
   {
+    "date": "20270102",
+    "name": "RelayProtocol",
+    "type": "Protocol Exploit",
+    "Lost": 6662.8,
+    "lossType": "ETH",
+    "Contract": "",
+    "chain": "EVM"
+  },
+  {
     "date": "20270101",
     "name": "ARESSHIELD",
     "type": "Access Control Bypass",
