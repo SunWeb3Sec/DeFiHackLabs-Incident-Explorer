@@ -7451,5 +7451,13 @@
     "images": [],
     "Lost": "$7.4K",
     "Contract": ""
+  },
+  "RelayProtocol": {
+    "type": "Protocol Exploit",
+    "date": "2027-01-02",
+    "rootCause": "RelayProtocol exploited on EVM chains. Stolen funds (~$10.9M USD equivalent) swapped to 6,662.8 ETH held in wallets 0xE3E665..C7E4d and 0xe8d5F0...311A6.\n\n**Source:** [https://twitter.com/PeckShieldAlert/status/2138963410155176274](https://twitter.com/PeckShieldAlert/status/2138963410155176274)",
+    "images": [],
+    "Lost": "6662.80 ETH",
+    "Contract": ""
   }
 }
